@@ -37,5 +37,3 @@ Troubleshooting
 - If replies are `Sorry, I couldn't reach the model. Is Ollama running?`, verify the LLM server is running and reachable.
 - If you see CORS errors, serve the files via an HTTP server (step 2) or adjust server CORS settings.
 
-License
-- No license specified. Use as you like.
