@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Chat</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div class="shell">
+
+  <!-- HEADER -->
+  <header>
+    <div class="avatar">
+      <svg viewBox="0 0 24 24">
+        <path d="M12 2a5 5 0 015 5 5 5 0 01-5 5 5 5 0 01-5-5 5 5 0 015-5"/>
+        <path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/>
+      </svg>
+    </div>
+    <div class="header-info">
+      <div class="header-name">Nova</div>
+      <div class="header-status">
+        <span class="dot"></span>
+        online · model active
+      </div>
+    </div>
+    <div class="header-actions">
+      <button class="icon-btn" title="Search">
+        <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.35-4.35"/></svg>
+      </button>
+      <button class="icon-btn" id="clear-history-btn" title="Clear history">
+        <svg viewBox="0 0 24 24">
+          <path d="M6 7h12M9 7V5h6v2m-7 0v12a2 2 0 002 2h4a2 2 0 002-2V7"/>
+        </svg>
+      </button>
+      <button class="icon-btn" title="Settings">
+        <svg viewBox="0 0 24 24">
+          <circle cx="12" cy="12" r="3"/>
+          <path d="M12 1v2m0 18v2M4.22 4.22l1.42 1.42m12.72 12.72 1.42 1.42M1 12h2m18 0h2M4.22 19.78l1.42-1.42m12.72-12.72 1.42-1.42"/>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- MESSAGES -->
+  <div class="messages" id="messages">
+
+    <div class="day-divider">today</div>
+
+    <!-- initial bot message -->
+    <div class="msg bot">
+      <div class="msg-avatar">AI</div>
+      <div class="msg-content">
+        <div class="msg-meta">Nova · 12:00</div>
+        <div class="bubble">
+          Hey! I'm Nova — your AI assistant. Ask me anything. What's on your mind?
+        </div>
+      </div>
+    </div>
+
+    <!-- typing indicator — toggle display via JS: style="display:none" / style="display:flex" -->
+    <div class="msg bot" id="typing-indicator" style="display:none;">
+      <div class="msg-avatar">AI</div>
+      <div class="msg-content">
+        <div class="bubble typing-bubble">
+          <span></span><span></span><span></span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- INPUT BAR -->
+  <div class="input-bar">
+    <div class="input-wrap">
+      <button class="attach-btn" id="attach-btn" title="Attach file">
+        <svg viewBox="0 0 24 24">
+          <path d="M21.44 11.05l-9.19 9.19a6 6 0 01-8.49-8.49l9.19-9.19a4 4 0 015.66 5.66l-9.2 9.19a2 2 0 01-2.83-2.83l8.49-8.48"/>
+        </svg>
+      </button>
+      <textarea
+        id="chat-input"
+        placeholder="Ask Nova anything…"
+        rows="1"
+      ></textarea>
+    </div>
+    <button id="send-btn" title="Send">
+      <svg viewBox="0 0 24 24">
+        <line x1="22" y1="2" x2="11" y2="13"/>
+        <polygon points="22 2 15 22 11 13 2 9 22 2"/>
+      </svg>
+    </button>
+  </div>
+
+</div>
+
+<!-- your JS file -->
+<script src="script.js"></script>
+
+</body>
+</html>
